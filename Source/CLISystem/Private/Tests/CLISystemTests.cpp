@@ -168,6 +168,9 @@ namespace CLISystemTests
 	}
 }
 
+// The tests are in a namespace of their own: a file-scope using-directive would leak into the other files of a unity build.
+namespace CLISystemTestsSuite
+{
 using namespace CLISystemTests;
 
 // ------------------------------------------------------------------------------------------------- codec
@@ -504,5 +507,7 @@ bool FCLIComponentSendDuringStartupTest::RunTest(const FString&)
 	});
 	return true;
 }
+
+} // namespace CLISystemTestsSuite
 
 #endif // WITH_DEV_AUTOMATION_TESTS
