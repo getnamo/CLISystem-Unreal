@@ -2,6 +2,7 @@
 	"FileVersion": 3,
 	"Version": 1,
 	"VersionName": "1.4.0",
+	"EngineVersion": "5.9.0",
 	"FriendlyName": "CLISystem",
 	"Description": "Run command line processes from Unreal and talk to them over stdin/stdout, as text or bytes, on a background thread.",
 	"Category": "CLI",
